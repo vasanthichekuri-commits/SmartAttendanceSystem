@@ -1,0 +1,183 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Smart Attendance System</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="app-container">
+    <!-- Header -->
+    <header class="main-header">
+      <div class="header-content">
+        <h1>🎓 Smart Attendance System</h1>
+        <p class="subtitle">Efficient & Easy</p>
+      </div>
+    </header>
+
+    <!-- Navigation -->
+    <nav class="navbar">
+      <button class="nav-btn active" data-view="dashboard">📊 Dashboard</button>
+      <button class="nav-btn" data-view="register">📝 Registration</button>
+      <button class="nav-btn" data-view="recognize">🤳 Recognize</button>
+      <button class="nav-btn" data-view="present">✅ Present List</button>
+      <button class="nav-btn" data-view="absent">❌ Absentees List</button>
+      <button class="nav-btn" data-view="all">📋 All Records</button>
+    </nav>
+
+    <!-- Main Content -->
+    <main class="main-content">
+      
+      <!-- Dashboard View -->
+      <section id="dashboard" class="view-section active">
+        <div class="dashboard-grid">
+          <div class="stat-card present-card">
+            <div class="stat-number" id="presentCount">0</div>
+            <div class="stat-label">Present Today</div>
+          </div>
+          <div class="stat-card absent-card">
+            <div class="stat-number" id="absentCount">0</div>
+            <div class="stat-label">Absent Today</div>
+          </div>
+          <div class="stat-card total-card">
+            <div class="stat-number" id="totalCount">0</div>
+            <div class="stat-label">Total Records</div>
+          </div>
+        </div>
+        <div class="quick-action">
+          <h3>Quick Mark Present</h3>
+          <form id="quickForm">
+            <input 
+              type="text" 
+              id="quickName" 
+              placeholder="Enter Name" 
+              required
+            >
+            <button type="submit">Mark Present</button>
+          </form>
+        </div>
+      </section>
+
+      <!-- Registration View -->
+      <section id="register" class="view-section">
+        <h2>📝 Register New Person</h2>
+        <div class="register-container">
+          <div class="video-section">
+            <video id="registerVideo" class="live-video" playsinline autoplay></video>
+            <canvas id="registerCanvas" style="display: none;"></canvas>
+            <div class="video-controls">
+              <button id="startRegisterBtn" type="button" class="btn-primary">Start Camera</button>
+              <button id="stopRegisterBtn" type="button" class="btn-secondary" style="display: none;">Stop Camera</button>
+            </div>
+          </div>
+          
+          <form id="registrationForm" class="form-card">
+            <h3>Registration Details</h3>
+            <input 
+              type="text" 
+              id="regName" 
+              placeholder="Full Name" 
+              required
+            >
+            <input 
+              type="email" 
+              id="regEmail" 
+              placeholder="Email (optional)"
+            >
+            <input 
+              type="text" 
+              id="regId" 
+              placeholder="ID/Roll Number (optional)"
+            >
+            <div class="registration-progress">
+              <p id="regProgress">Enter name and start camera to begin automatic registration</p>
+              <div class="progress-bar">
+                <div id="regProgressBar" class="progress-fill"></div>
+              </div>
+            </div>
+            <button type="button" id="registerSubmitBtn" class="btn-primary" style="display: none;">
+              ✅ Complete Registration
+            </button>
+          </form>
+        </div>
+
+        <div id="registeredList" class="registered-list"></div>
+      </section>
+
+      <!-- Recognition View -->
+      <section id="recognize" class="view-section">
+        <h2>🤳 Live Face Recognition</h2>
+        <div class="recognize-container">
+          <div class="video-section">
+            <video id="recognizeVideo" class="live-video" playsinline autoplay></video>
+            <canvas id="recognizeCanvas" style="display: none;"></canvas>
+            <div class="video-controls">
+              <button id="startRecognizeBtn" type="button" class="btn-primary">Start Camera</button>
+              <button id="stopRecognizeBtn" type="button" class="btn-secondary" style="display: none;">Stop Camera</button>
+            </div>
+          </div>
+          
+          <div class="recognize-info">
+            <div class="status-box">
+              <h3>Recognition Status</h3>
+              <p id="recognizeStatus">📷 Camera is off. Start camera to begin.</p>
+              <div id="recognizeResult" class="result-box" style="display: none;">
+                <p id="resultName"></p>
+                <p id="resultConfidence"></p>
+              </div>
+            </div>
+            
+            <div class="auto-capture">
+              <label>
+                <input type="checkbox" id="autoCapture" checked> 
+                Auto-capture & recognize every 2 seconds
+              </label>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Present List View -->
+      <section id="present" class="view-section">
+        <h2>Present Today</h2>
+        <div id="presentList" class="record-list">
+          <p class="empty">Loading...</p>
+        </div>
+      </section>
+
+      <!-- Absent List View -->
+      <section id="absent" class="view-section">
+        <h2>Absentees Today</h2>
+        <div id="absentList" class="record-list">
+          <p class="empty">Loading...</p>
+        </div>
+      </section>
+
+      <!-- All Records View -->
+      <section id="all" class="view-section">
+        <h2>All Attendance Records</h2>
+        <div class="export-controls">
+          <button class="export-btn" onclick="downloadCSV()" title="Download attendance data as CSV file">
+            📥 Download CSV
+          </button>
+          <button class="export-btn" onclick="viewAsCSV()" title="View attendance data in CSV format">
+            👁️ View CSV
+          </button>
+        </div>
+        <div id="allList" class="record-list">
+          <p class="loading">Loading...</p>
+        </div>
+      </section>
+
+    </main>
+
+    <!-- Footer -->
+    <footer class="main-footer">
+      <p>&copy; 2026 Smart Attendance System | All Rights Reserved</p>
+    </footer>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>

@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Attendance Dashboard</title>
+  <style>
+    body { font-family: sans-serif; padding: 20px; }
+    h1 { color: #2c3e50; }
+    table { width: 100%; border-collapse: collapse; margin-top: 20px; }
+    th, td { padding: 10px; border: 1px solid #ccc; }
+    th { background-color: #f4f4f4; }
+  </style>
+</head>
+<body>
+  <h1>Attendance Records</h1>
+  <table>
+    <thead>
+      <tr><th>Name</th><th>Timestamp</th></tr>
+    </thead>
+    <tbody id="attendance-body"></tbody>
+  </table>
+
+  <script>
+    fetch('/api/attendance')
+      .then(res => res.json())
+      .then(data => {
+        const tbody = document.getElementById('attendance-body');
+        data.forEach(record => {
+          const row = `<tr><td>${record.name}</td><td>${record.timestamp}</td></tr>`;
+          tbody.innerHTML += row;
+        });
+      });
+  </script>
+</body>
+</html>

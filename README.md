@@ -889,63 +889,7 @@ We welcome contributions from the community!
 
 ---
 
-## 👨‍💻 Author
 
-<div align="center">
-  <img src="https://github.com/maruthivelaga.png" width="120px;" alt="Maruthi Velaga" style="border-radius: 50%;"/><br>
-  <h3>Maruthi Velaga</h3>
-  <p>Computer Science Student | Aspiring Software Engineer</p>
-  <p>
-    <a href="https://linkedin.com/in/maruthivelaga">
-      <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" />
-    </a>
-    <a href="https://github.com/maruthivelaga">
-      <img src="https://img.shields.io/badge/GitHub-100000?style=for-the-badge&logo=github&logoColor=white" />
-    </a>
-    <a href="mailto:maruthivelaga6@gmail.com">
-      <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" />
-    </a>
-  </p>
-</div>
-
-### Contact
-
-📧 **Email:** maruthivelaga6@gmail.com  
-💼 **LinkedIn:** [linkedin.com/in/maruthivelaga](https://linkedin.com/in/maruthivelaga)  
-🐙 **GitHub:** [github.com/maruthivelaga](https://github.com/maruthivelaga)  
-📍 **Location:** India
-
----
-
-## 📜 License
-
-This project is licensed under the **MIT License** and is free for academic, personal, and commercial use.
-
-```
-MIT License
-
-Copyright (c) 2026 Maruthi Velaga
-
-Permission is hereby granted, free of charge, to any person obtaining a copy
-of this software and associated documentation files (the "Software"), to deal
-in the Software without restriction, including without limitation the rights
-to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
-copies of the Software, and to permit persons to whom the Software is
-furnished to do so, subject to the following conditions:
-
-The above copyright notice and this permission notice shall be included in all
-copies or substantial portions of the Software.
-
-THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
-IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
-FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
-AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
-LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
-OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
-SOFTWARE.
-```
-
----
 
 ## 🙏 Acknowledgments
 

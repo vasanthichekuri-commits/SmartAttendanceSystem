@@ -922,12 +922,3 @@ We welcome contributions from the community!
 
 ---
 
-<div align="center">
-
-**If you find this project useful, please consider giving it a ⭐️!**
-
-Made with ❤️ by [Maruthi Velaga](https://github.com/maruthivelaga)
-
-*This project reflects applied AI, structured engineering, and real-world readiness.*
-
-</div>
